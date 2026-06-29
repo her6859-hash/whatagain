@@ -779,7 +779,7 @@ export default function App() {
           alignItems: 'flex-end',
           justifyContent: 'center',
           background: 'rgba(0,0,0,0.45)',
-          backdropFilter: 'blur(6px)',
+          ,
         }}
         onClick={(e) => {
           if (e.target === e.currentTarget) {
@@ -1108,7 +1108,7 @@ export default function App() {
         alignItems: 'center',
         justifyContent: 'center',
         background: 'rgba(0,0,0,0.5)',
-        backdropFilter: 'blur(6px)',
+        ,
         padding: '0 24px',
       }}
       onClick={(e) => {
@@ -1253,7 +1253,7 @@ export default function App() {
                   borderRadius: 20,
                   border: 'none',
                   background: 'rgba(255,255,255,0.2)',
-                  backdropFilter: 'blur(10px)',
+                  : 'blur(10px)',
                   color: 'white',
                   fontSize: 20,
                   fontWeight: 800,
@@ -1388,7 +1388,7 @@ export default function App() {
             style={{
               margin: '0 16px 12px',
               background: 'rgba(255,255,255,0.2)',
-              backdropFilter: 'blur(10px)',
+              : 'blur(10px)',
               border: '1px solid rgba(255,255,255,0.3)',
               borderRadius: 18,
               padding: '14px 18px',
@@ -1428,7 +1428,7 @@ export default function App() {
         <div
           style={{
             background: 'rgba(255,255,255,0.12)',
-            backdropFilter: 'blur(20px)',
+            : 'blur(20px)',
             borderRadius: '24px 24px 0 0',
             margin: '8px 0 0',
             padding: '16px 16px 120px',
@@ -1722,7 +1722,7 @@ export default function App() {
               borderRadius: 14,
               border: 'none',
               background: 'rgba(255,255,255,0.25)',
-              backdropFilter: 'blur(10px)',
+              : 'blur(10px)',
               color: 'white',
               fontSize: 15,
               fontWeight: 700,
@@ -1741,7 +1741,7 @@ export default function App() {
           style={{
             margin: '0 16px 14px',
             background: 'rgba(255,255,255,0.2)',
-            backdropFilter: 'blur(10px)',
+            : 'blur(10px)',
             border: '1px solid rgba(255,255,255,0.3)',
             borderRadius: 18,
             padding: '14px 18px',
@@ -1902,7 +1902,7 @@ export default function App() {
               flexDirection: 'column' as const,
               gap: 8,
               background: 'rgba(255,255,255,0.1)',
-              backdropFilter: 'blur(10px)',
+              : 'blur(10px)',
             }}
           >
             <span style={{ fontSize: 28, color: 'rgba(255,255,255,0.6)' }}>
